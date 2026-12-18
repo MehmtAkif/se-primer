@@ -10,9 +10,9 @@ olduğunu** görürsün. Bir AI tutor sana ipucu verir ama **cevabı vermez**.
 
 | | Link |
 |---|---|
-| GitHub repo | ⟨REPO_LINKI⟩ |
-| Çalışan uygulama (Google AI Studio) | ⟨AISTUDIO_LINKI⟩ |
-| Demo video (~60 sn, Cypress kaydı) | [`demo/demo.mp4`](demo/demo.mp4) |
+| GitHub repo | https://github.com/MehmtAkif/se-primer |
+| Çalışan uygulama (Google AI Studio) | https://ai.studio/apps/74398529-b368-4e3e-ba68-786e181f0102 (herkese açık, linki olan oynar) |
+| Demo video (~60 sn, Cypress kaydı) | [`demo/demo.mp4`](https://github.com/MehmtAkif/se-primer/blob/main/demo/demo.mp4) |
 
 ## Teslim kalemleri nerede?
 
@@ -22,7 +22,7 @@ olduğunu** görürsün. Bir AI tutor sana ipucu verir ama **cevabı vermez**.
 | Tasarım (15) | [`DESIGN.md`](DESIGN.md) + Stitch ekranları [`tasarim/stitch/`](tasarim/stitch/) (giriş, sahne, son) |
 | Çalışan uygulama (20) | AI Studio linki (yukarıda). Kodun birebir kopyası: [`app/`](app/) |
 | Tutor eval (25) | [`eval/RAPOR.md`](eval/RAPOR.md): 20 cevap, elle etiket, oranlar + güven aralığı + hata türleri |
-| Cypress demo (10) | [`cypress/e2e/`](cypress/e2e/) (K1–K5, 32 yolun hepsi) + [`demo/demo.mp4`](demo/demo.mp4) |
+| Cypress demo (10) | [`cypress/e2e/`](cypress/e2e/) (K1–K5, 32 yolun hepsi) + [`demo/demo.mp4`](https://github.com/MehmtAkif/se-primer/blob/main/demo/demo.mp4) |
 | Ürün kararı (10) | Bu dosyada, [aşağıda](#ürün-kararı-yapmadığım-3-özellik) |
 
 ## Nasıl çalışır?
