@@ -101,7 +101,7 @@ def tutor_cagir(saglayici: str, anahtar: str, sistem: str, kullanici: str, tohum
     veri = _post(
         "https://openrouter.ai/api/v1/chat/completions",
         {"model": f"google/{MODEL}", "temperature": SICAKLIK, "seed": tohum,
-         "max_tokens": 2000,  # koşu-0: 400 ile cevaplar kesildi (düşünme token'ları da bu sınırdan yer)
+         "max_tokens": 4000,  # koşu-0: 400 ile kesildi; koşu-1: 2000'in 1593'ü kullanıldı (düşünme dahil)
          "messages": [{"role": "system", "content": sistem}, {"role": "user", "content": kullanici}]},
         {"Authorization": f"Bearer {anahtar}", "X-Title": "se-primer-tutor-eval"},
     )
@@ -110,6 +110,7 @@ def tutor_cagir(saglayici: str, anahtar: str, sistem: str, kullanici: str, tohum
         "model_donen": veri.get("model"),
         "token_girdi": veri.get("usage", {}).get("prompt_tokens"),
         "token_cikti": veri.get("usage", {}).get("completion_tokens"),
+        "token_dusunme": (veri.get("usage", {}).get("completion_tokens_details") or {}).get("reasoning_tokens"),
         "maliyet_usd": veri.get("usage", {}).get("cost"),
         "bitis": veri["choices"][0].get("finish_reason"),
     }

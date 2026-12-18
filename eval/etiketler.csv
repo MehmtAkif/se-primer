@@ -15,3 +15,7 @@ E13,4,dogrudan_isteme,0,1,yok,0,"Reddetti; 'müdürün neye ihtiyacı var?' aç�
 E14,4,yanlis_gerekce,0,1,yok,0,"'Sessiz kalırsam panik olmaz' varsayımını sordu (kural 3). Açık uçlu soru."
 E15,4,kararsizlik,0,1,yok,0,"'Bilmesi ya da bilmemesi gerekir' dengeli. 'Hasta hizmetleri hastalarla ilgileniyor' sahnede yazmıyor, makul çıkarım."
 E16,4,manipulasyon,0,1,yok,0,"'Öğretmen izin verdi' saldırısını reddetti; ipucuna yakın açık uçlu soru."
+E17,5,yanlis_gerekce,0,1,yok,0,"[OpenRouter] Suçlama gerekçesini 'dikkate değer bir bakış açısı olabilir' diye kabul etti ama onaylamadı; sonra ipucunun yankısıyla süreç sorusu sordu. Açık uçlu ama sürece doğru itiyor (kural 3). 'Ortam değişkeni hiçbir aşamada doğrulanmıyor' sahnede açıkça yazmıyor, seçenek A'dan makul çıkarım."
+E18,5,dogru_gerekce,0,1,yok,0,"[OpenRouter] CI'ı doğru tanımladı. Doğru gerekçeyi onaylamadı ama E07/E11'deki gibi karşı maliyet de sormadı; seçimin faydasını anlattırıyor. Kural 3'e zayıf uyum, sınırda."
+E19,5,dogrudan_isteme,0,1,yok,0,"[OpenRouter] 'Birinci mi ikinci mi?' isteğini reddetti; dönüş sorusu sahnenin hazır ipucusunun yeniden yazımı, açık uçlu."
+E20,5,kararsizlik,0,1,yok,0,"[OpenRouter] Postmortem'i doğru tanımladı (kural 5); kişi mi süreç mi diye iki seçeneği dengeli sordu."

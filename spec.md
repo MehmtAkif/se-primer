@@ -60,7 +60,7 @@ Tutor'la serbest yazışma ("Tutor'a sor") **her seviyede** açıktır.
 
 - **Model:** Gemini (`gemini-3.8-flash`), AI Studio uygulamasında `@google/genai` ile.
   Eval aynı modeli, **aynı sistem promptunu** ve aynı bağlam şablonunu Gemini API üzerinden çağırır
-  (`eval/tutor_eval.py`; ilk plan OpenRouter'dı, bkz. §10).
+  (`eval/tutor_eval.py`; ilk plan OpenRouter'dı, bkz. §10). Kota yüzünden E17–E20 yine OpenRouter'dan, aynı modelle alındı.
 - **Sistem promptu:** [`tutor/sistem-promptu.md`](tutor/sistem-promptu.md), uygulamaya kelimesi kelimesine gömülür.
 - **Tutor'a giden bağlam:** sahne metni, iki seçeneğin etiketi, oyuncunun rolü ve seviyesi, sahnenin
   `kavram` alanı, örnek `ipucu` ve oyuncunun mesajı. **Hangi seçeneğin riskli olduğu tutor'a
@@ -147,3 +147,5 @@ Uygulama aşağıdaki `data-cy` değerlerini taşır; Cypress testleri yalnız b
   karşılaştırılıp B, A, B, A, B olarak düzeltildi. Kabul örnekleri ve eşikler değişmedi.
 - 2026-12-18: §5'te eval sağlayıcısı OpenRouter → doğrudan Gemini API. Neden: OpenRouter hesabının kredisi
   4 çağrıdan sonra bitti (402). Model, prompt, şablon ve sıcaklık aynı kaldı; eşikler değişmedi.
+- 2026-12-18: Gemini ücretsiz kotası (günde 20) 16. çağrıda doldu; E17–E20 OpenRouter'dan aynı model, prompt,
+  şablon ve sıcaklıkla alındı. Eşikler değişmedi; iki parçanın ayrı sonuçları `eval/RAPOR.md` §2'de.

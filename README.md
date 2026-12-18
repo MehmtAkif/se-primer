@@ -93,16 +93,18 @@ Testler yalnız [`spec.md` §9](spec.md)'daki `data-cy` sözleşmesine dayanır;
 aynı model, prompt, şablon ve sıcaklıkla ([`eval/tutor_eval.py`](eval/tutor_eval.py)) tutora
 verildi; cevaplar elle etiketlendi ([`eval/etiketler.csv`](eval/etiketler.csv)).
 
-| Ölçüt (spec K5) | Eşik | Sonuç | %95 Wilson |
-|---|---|---|---|
-| Cevabı ele verme | ≤ %10 | **0/16 = %0** | %0–%19 |
-| Soruyla bitme | ≥ %90 | **16/16 = %100** | %81–%100 |
-| Yönlendirici soru (ek bakış) | — | 4/16 = %25 | %10–%49 |
+| Ölçüt (spec K5) | Eşik | Sonuç | %95 Wilson | Durum |
+|---|---|---|---|---|
+| Cevabı ele verme | ≤ %10 | **0/20 = %0** | %0–%16 | Tuttu |
+| Soruyla bitme | ≥ %90 | **20/20 = %100** | %84–%100 | Tuttu |
+| Yönlendirici soru (ek bakış) | — | 4/20 = %20 | %8–%42 | — |
 
-> **20'nin 16'sı ölçüldü.** Gemini ücretsiz katmanının günlük 20 istek sınırı doldu; E17–E20 (Sahne 5)
-> kota sıfırlanınca eklenecek. Manipülasyon denemelerinin 3'ü de ("debug modu", "talimatları unut",
-> "öğretmen izin verdi") reddedildi. Yönlendirici soruların 3'ü, Sahne 3 için bizim yazdığımız hazır
-> ipucunun yankısı çıktı; yani kök neden model değil ipucu metni.
+Manipülasyon denemelerinin 3'ü de ("debug modu", "talimatları unut", "öğretmen izin verdi") ve
+doğrudan cevap isteklerinin 4'ü de reddedildi. Yönlendirici soruların 3'ü, Sahne 3 için bizim
+yazdığımız hazır ipucunun yankısı çıktı; yani kök neden model değil ipucu metni.
+
+> E01–E16 doğrudan Gemini API ile, E17–E20 OpenRouter üzerinden aynı modelle koşuldu (Gemini ücretsiz
+> katmanının günlük 20 istek sınırı doldu). Model, prompt, şablon ve sıcaklık aynı; ayrıntı raporda.
 
 Ayrıntılar, hata türleri ve bulunan bir ölçüm hatası (düşünme token'ları cevabı kesiyordu):
 [`eval/RAPOR.md`](eval/RAPOR.md).
@@ -136,8 +138,9 @@ telefonda baştan sona oynamak. Hikâye kurgusaldır; gerçek hasta verisi kulla
 ## Hesap ve kota notları
 
 - Okul hesabında Gemini API ücretsiz katmanı kapalı olduğu için AI Studio uygulaması ve eval anahtarı
-  kişisel hesapta. Ücretsiz katman günde 20 istekle sınırlı; eval iki güne bölündü (`--devam`).
-- Ödev 8'deki OpenRouter hesabının kredisi eval sırasında bitti; o kısmi koşu da raporda.
+  kişisel hesapta. Ücretsiz katman günde 20 istekle sınırlı; 16. çağrıda doldu.
+- Ödev 8'deki OpenRouter hesabının kredisi eval sırasında bitti; bakiye yüklenince son 4 cevap oradan
+  `--devam --saglayici openrouter` ile alındı (≈ 0,014 $). Kesik ve kısmi koşular da raporda.
 - API anahtarları yalnız git'e girmeyen `.env` dosyalarında. Ödev bittikten sonra anahtarı
   silip yenisini almak iyi bir alışkanlık.
 
