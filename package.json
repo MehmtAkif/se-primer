@@ -10,7 +10,9 @@
     "cy:run": "cypress run --browser electron",
     "cy:open": "cypress open",
     "demo": "start-server-and-test app:dev http://localhost:3000 cy:demo",
-    "cy:demo": "cypress run --browser electron --config-file cypress.demo.config.js"
+    "cy:demo": "cypress run --browser electron --config-file cypress.demo.config.js",
+    "demo:youtube": "start-server-and-test app:dev http://localhost:3000 cy:youtube",
+    "cy:youtube": "cypress run --browser chrome --config-file cypress.youtube.config.js"
   },
   "devDependencies": {
     "cypress": "16.2.1",
