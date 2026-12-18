@@ -12,6 +12,7 @@ olduğunu** görürsün. Bir AI tutor sana ipucu verir ama **cevabı vermez**.
 |---|---|
 | GitHub repo | https://github.com/MehmtAkif/se-primer |
 | Çalışan uygulama (Google AI Studio) | https://ai.studio/apps/74398529-b368-4e3e-ba68-786e181f0102 (herkese açık, linki olan oynar) |
+| Demo video (YouTube, 65 sn) | https://youtu.be/itUpge-tVek |
 | Demo video (~60 sn, Cypress kaydı) | [`demo/demo.mp4`](https://github.com/MehmtAkif/se-primer/blob/main/demo/demo.mp4) |
 
 ## Teslim kalemleri nerede?
