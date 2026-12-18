@@ -1,0 +1,19 @@
+{
+  "name": "se-primer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SE Primer (YZM301 Ödev 6): Cypress E2E testleri ve demo videosu. Uygulama app/ klasöründe (Google AI Studio çıktısı).",
+  "scripts": {
+    "app:install": "npm --prefix app install",
+    "app:dev": "npm --prefix app run dev",
+    "test": "start-server-and-test app:dev http://localhost:3000 cy:run",
+    "cy:run": "cypress run --browser electron",
+    "cy:open": "cypress open",
+    "demo": "start-server-and-test app:dev http://localhost:3000 cy:demo",
+    "cy:demo": "cypress run --browser electron --config-file cypress.demo.config.js"
+  },
+  "devDependencies": {
+    "cypress": "16.2.1",
+    "start-server-and-test": "3.0.13"
+  }
+}

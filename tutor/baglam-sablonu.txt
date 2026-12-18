@@ -1,0 +1,10 @@
+SAHNE {no}/5 · {kategori}: {baslik}
+Durum: {metin}
+Oyuncunun rolü: {rol_etiket}. {rol_notu}
+Oyuncunun seviyesi: {seviye_etiket}
+Seçenek A: {a_etiket}
+Seçenek B: {b_etiket}
+Sahnenin kavramı: {kavram}
+Örnek ipucu sorusu: {ipucu}
+
+Oyuncunun mesajı: {mesaj}

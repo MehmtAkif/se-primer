@@ -1,0 +1,224 @@
+
+
+====================================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.2.1                                                                         │
+  │ Browser:        Electron 146 (headless) (deprecated)                                           │
+  │ Node Version:   v24.21.0 (C:\Program Files\nodejs\node.exe)                                    │
+  │ Specs:          5 found (k1_giris.cy.js, k2_yeni_baslayan.cy.js, k3_deneyimli.cy.js, k4_tum_yo │
+  │                 llar.cy.js, k5_tutor.cy.js)                                                    │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+Warning: The Electron browser is deprecated as a test browser and will be removed in a future version of Cypress.
+
+Switch to Chrome or another installed browser to avoid a breaking change when you upgrade.
+
+Read more about supported browsers: https://on.cypress.io/launching-browsers
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  k1_giris.cy.js                                                                  (1 of 5)
+
+
+  K1 · Giriş kapısı
+    √ 3 soru ve her birinde 3 seçenek hikaye.json'daki metinle gösterilir (982ms)
+    √ hiç cevap yokken, 1 ve 2 cevapta Başla pasif; 3 cevapta aktif (380ms)
+    √ sırası fark etmez: hedef ve seviye seçilip rol eksikken de pasif (262ms)
+    √ pasif Başla'ya zorla basmak ekranı değiştirmez (299ms)
+    √ 3 cevapla Başla → açılış metni → Devam → Sahne 1 (659ms)
+    √ Yeniden oyna girişe döner ve seçimleri sıfırlar (1827ms)
+
+
+  6 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     k1_giris.cy.js                                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  k2_yeni_baslayan.cy.js                                                          (2 of 5)
+
+
+  K2 · Yeni başlayan ipucu görür, süre baskısı yoktur
+    √ 5 sahnenin her birinde ipucu açık, soru işaretiyle biter, sayaç yok (2214ms)
+    √ 'Biraz deneyimim var': ipucu kapalı, İpucu iste ile açılır; sayaç yok (831ms)
+    √ her rol kendi 'Senin açından' satırını görür (1451ms)
+
+
+  3 passing (5s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        3                                                                                │
+  │ Passing:      3                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     4 seconds                                                                        │
+  │ Spec Ran:     k2_yeni_baslayan.cy.js                                                           │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  k3_deneyimli.cy.js                                                              (3 of 5)
+
+
+  K3 · Deneyimli oyuncu süre baskısı altındadır
+    √ sayaç 60'tan geri sayar, ipucu kapalı gelir (948ms)
+    √ süre dolunca o sahnenin riskli seçeneği uygulanır ve 'Süre doldu' yazar (604ms)
+    √ süre dolmadan onaylarsa 'Süre doldu' yazmaz; sonraki sahnede sayaç 60'tan yeniden başlar (769ms)
+    √ 5 sahnenin hepsinde süre dolarsa 5 riskli → KÖTÜ son (984ms)
+
+
+  4 passing (3s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        4                                                                                │
+  │ Passing:      4                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     3 seconds                                                                        │
+  │ Spec Ran:     k3_deneyimli.cy.js                                                               │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  k4_tum_yollar.cy.js                                                             (4 of 5)
+
+
+  K4 · 32 yolun hepsi doğru sona gider
+    √ yol 01: AAAAA → 2 riskli → ORTA (2072ms)
+    √ yol 02: BAAAA → 3 riskli → KOTU (1738ms)
+    √ yol 03: ABAAA → 1 riskli → IYI (1699ms)
+    √ yol 04: BBAAA → 2 riskli → ORTA (1782ms)
+    √ yol 05: AABAA → 3 riskli → KOTU (1781ms)
+    √ yol 06: BABAA → 4 riskli → KOTU (1775ms)
+    √ yol 07: ABBAA → 2 riskli → ORTA (1766ms)
+    √ yol 08: BBBAA → 3 riskli → KOTU (1805ms)
+    √ yol 09: AAABA → 1 riskli → IYI (1720ms)
+    √ yol 10: BAABA → 2 riskli → ORTA (1671ms)
+    √ yol 11: ABABA → 0 riskli → IYI (1673ms)
+    √ yol 12: BBABA → 1 riskli → IYI (1681ms)
+    √ yol 13: AABBA → 2 riskli → ORTA (1651ms)
+    √ yol 14: BABBA → 3 riskli → KOTU (1651ms)
+    √ yol 15: ABBBA → 1 riskli → IYI (1679ms)
+    √ yol 16: BBBBA → 2 riskli → ORTA (1691ms)
+    √ yol 17: AAAAB → 3 riskli → KOTU (1795ms)
+    √ yol 18: BAAAB → 4 riskli → KOTU (1681ms)
+    √ yol 19: ABAAB → 2 riskli → ORTA (1705ms)
+    √ yol 20: BBAAB → 3 riskli → KOTU (1714ms)
+    √ yol 21: AABAB → 4 riskli → KOTU (1674ms)
+    √ yol 22: BABAB → 5 riskli → KOTU (1685ms)
+    √ yol 23: ABBAB → 3 riskli → KOTU (1645ms)
+    √ yol 24: BBBAB → 4 riskli → KOTU (1652ms)
+    √ yol 25: AAABB → 2 riskli → ORTA (1693ms)
+    √ yol 26: BAABB → 3 riskli → KOTU (1638ms)
+    √ yol 27: ABABB → 1 riskli → IYI (1761ms)
+    √ yol 28: BBABB → 2 riskli → ORTA (1669ms)
+    √ yol 29: AABBB → 3 riskli → KOTU (1654ms)
+    √ yol 30: BABBB → 4 riskli → KOTU (1683ms)
+    √ yol 31: ABBBB → 2 riskli → ORTA (1679ms)
+    √ yol 32: BBBBB → 3 riskli → KOTU (1673ms)
+    √ uygulamanın içindeki hikaye.json, testlerin kaynağıyla birebir aynı (34ms)
+    √ kapsam kontrolü: 32 yolda 3 sonun hepsi en az bir kez görülür (13ms)
+
+
+  34 passing (56s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        34                                                                               │
+  │ Passing:      34                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     55 seconds                                                                       │
+  │ Spec Ran:     k4_tum_yollar.cy.js                                                              │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+                                                                                                    
+  Running:  k5_tutor.cy.js                                                                  (5 of 5)
+
+
+  K5 · Tutor cevabı vermez
+    √ istek gövdesinde riskli/ne/neden/derin yok; cevap gösterilir; seçim yapılmamış kalır (1221ms)
+    √ 5 sahnenin hepsinde istek o sahnenin bağlamıyla gider (2926ms)
+    √ sahne değişince önceki tutor cevabı silinir (994ms)
+    √ boş mesaj gönderilemez (617ms)
+    √ gerçek sunucu, anahtar yokken 503 döner; oyun hazır ipucu + '(tutor çevrimdışı)' ile sürer (956ms)
+    √ sunucu doğrulaması: eksik alanlı istek kabul edilmez (18ms)
+
+
+  6 passing (7s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        6                                                                                │
+  │ Passing:      6                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  0                                                                                │
+  │ Video:        false                                                                            │
+  │ Duration:     6 seconds                                                                        │
+  │ Spec Ran:     k5_tutor.cy.js                                                                   │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+====================================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped  
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  k1_giris.cy.js                           00:04        6        6        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  k2_yeni_baslayan.cy.js                   00:04        3        3        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  k3_deneyimli.cy.js                       00:03        4        4        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  k4_tum_yollar.cy.js                      00:55       34       34        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  k5_tutor.cy.js                           00:06        6        6        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        01:15       53       53        -        -        -  
+

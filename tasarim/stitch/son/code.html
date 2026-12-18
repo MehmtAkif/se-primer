@@ -1,0 +1,168 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Son — SE Primer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFC174',
+        'on-primary': '#472A00',
+        'primary-container': '#F59E0B',
+        'on-primary-container': '#2A1700',
+        'secondary': '#45DFA4',
+        'on-secondary': '#003825',
+        'secondary-container': '#005137',
+        'on-secondary-container': '#BEFFDC',
+        'tertiary': '#8FD5FF',
+        'on-tertiary': '#00344A',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'background': '#0B1326',
+        'on-background': '#DAE2FD',
+        'surface': '#0B1326',
+        'surface-container-low': '#131B2E',
+        'surface-container': '#171F33',
+        'surface-container-high': '#222A3D',
+        'surface-container-highest': '#2D3449',
+        'on-surface': '#DAE2FD',
+        'on-surface-variant': '#BEC6E0',
+        'outline': '#8990A8',
+        'outline-variant': '#283044',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Albert Sans"', 'sans-serif'],
+        'headline': ['"Albert Sans"', 'sans-serif'],
+        'title': ['"Albert Sans"', 'sans-serif'],
+        'body': ['"Recursive"', 'sans-serif'],
+        'label': ['"Albert Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Recursive:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto bg-surface flex flex-col justify-between px-page-margin py-gutter-xl gap-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <div class="flex flex-col gap-gutter-xl">
+      <!-- Outcome Header -->
+      <header class="flex flex-col items-start gap-gutter-md pt-gutter-sm">
+        <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-full bg-secondary-container text-on-secondary-container font-label text-label-lg tracking-wider uppercase">
+          <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+          <span data-design-text-token="label-lg">İYİ SON</span>
+        </span>
+
+        <h1 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">08:25&#39;ten beri sistem ayakta, veri güvende</h1>
+
+        <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+          Regresyon testini bekleyip olası bir yan etkiyi yayından önce yakaladın; bekleyen 300 hastanın randevu kuyruğu veri kaybı olmadan açıldı ve nöbet sakin biçimde devredildi.
+        </p>
+      </header>
+
+      <!-- 5 Decisions List -->
+      <main class="flex flex-col gap-gutter-lg">
+        <section aria-label="Nöbet kararları" class="rounded-lg bg-surface-container border border-outline-variant divide-y divide-outline-variant">
+          <div class="flex items-center justify-between px-gutter-lg py-gutter-md min-h-12">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Mimari</span>
+            <span class="material-symbols-outlined text-secondary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Başarılı">check_circle</span>
+          </div>
+          <div class="flex items-center justify-between px-gutter-lg py-gutter-md min-h-12">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Test</span>
+            <span class="material-symbols-outlined text-secondary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Başarılı">check_circle</span>
+          </div>
+          <div class="flex items-center justify-between px-gutter-lg py-gutter-md min-h-12">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">KVKK</span>
+            <span class="material-symbols-outlined text-secondary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Başarılı">check_circle</span>
+          </div>
+          <div class="flex items-center justify-between px-gutter-lg py-gutter-md min-h-12">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">İletişim</span>
+            <span class="material-symbols-outlined text-error text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Uyarı">warning</span>
+          </div>
+          <div class="flex items-center justify-between px-gutter-lg py-gutter-md min-h-12">
+            <span class="font-title text-title-md text-on-surface" data-design-text-token="title-md">Postmortem</span>
+            <span class="material-symbols-outlined text-secondary text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-label="Başarılı">check_circle</span>
+          </div>
+        </section>
+
+        <!-- Takeaway Note Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex items-start gap-gutter-md">
+          <span class="material-symbols-outlined text-primary text-headline-md shrink-0 mt-0.5" aria-hidden="true">bookmark</span>
+          <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+            Staj için: ilk nöbetinde &#39;geri dönüş planı ne?&#39; diye sor.
+          </p>
+        </article>
+      </main>
+    </div>
+
+    <!-- Replay Button -->
+    <footer class="pt-gutter-sm pb-gutter-sm">
+      <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-xl py-gutter-md rounded-md bg-primary-container text-on-primary-container font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        <span class="material-symbols-outlined text-headline-md" aria-hidden="true">replay</span>
+        <span data-design-text-token="label-lg">Yeniden oyna</span>
+      </button>
+    </footer>
+
+  </div>
+
+
+</body></html>

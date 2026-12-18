@@ -1,0 +1,6 @@
+{
+  "name": "SE Primer",
+  "description": "Şehir Hastanesi randevu sistemi kesintisi: nöbetçi mühendis simülasyonu ve AI tutor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
